@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Gallery</title>
+</head>
+<body>
+    <h1>My Image Gallery</h1>
+
+    <figure>
+        <img src="https://www.bing.com/images/search?view=detailV2&ccid=S1dPiODc&id=89B2342A3683EC387076728DFADD20EC2D808526&thid=OIP.S1dPiODc5rCcWObk4DThygHaEo&mediaurl=https%3a%2f%2fwallpapercave.com%2fwp%2fwp2665214.jpg&exph=1600&expw=2560&q=beautiful+images&FORM=IRPRST&ck=444C428045610A7E04F5785595BF042F&selectedIndex=0&itb=0">
+        <figcaption>Beautiful Nature</figcaption>
+    </figure>
+
+    <figure>
+        <img src="https://www.bing.com/images/search?view=detailV2&ccid=C%2byfkJTn&id=C4EA1E237DCEF7C77E07992C24BEDCAA95974A01&thid=OIP.C-yfkJTnVYEckvH54iLLjgHaE5&mediaurl=https%3a%2f%2fwallpapercave.com%2fwp%2fwp2858563.jpg&exph=3264&expw=4928&q=beautiful+images&FORM=IRPRST&ck=EEF1240903C094B5328AA846375B12CF&selectedIndex=4&itb=0">
+        <figcaption>Beautiful Mountains</figcaption>
+    </figure>
+</body>
+
+</html>
