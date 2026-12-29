@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Descendant Selector</title>
+
+    <style>
+        .navigation li {
+            color: purple;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navigation">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </div>
+
+</body>
+</html>
