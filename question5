@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Combinators Practice</title>
+    <style>
+        .rooms > p {
+            color: #40e0d0;
+        }
+
+        .facilities p {
+            color: #2e8b57;
+        }
+
+        div ~ p {
+            color: #f4a300;
+        }
+    </style>
+</head>
+<body>
+
+    <section>
+        <div class="rooms">
+            <p>Room 1</p>
+            <p>Room 2</p>
+        </div>
+
+        <div class="facilities">
+            <div>
+                <p>Swimming Pool</p>
+                <p>Gym</p>
+            </div>
+            <p>Parking</p>
+        </div>
+
+        <p>Other Information</p>
+        <p>Contact Information</p>
+    </section>
+
+</body>
+</html>
