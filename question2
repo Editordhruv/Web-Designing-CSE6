@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Adjacent Sibling Selector</title>
+
+    <style>
+        h2 + p {
+            color: blue;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Basketball Game</h2>
+    <p>The basketball match starts at 5 PM.</p>
+
+    <p>Tickets are available online.</p>
+
+    <h2>Football Game</h2>
+    <p>The football match starts at 6 PM.</p>
+
+</body>
+</html>
